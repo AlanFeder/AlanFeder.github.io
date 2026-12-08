@@ -15,7 +15,7 @@ JEKYLL_ENV=production bundle exec jekyll build
 bundle exec bundler-audit check --update
 ```
 
-The Gemfile lists Jekyll 3.10 and the site's plugins directly. The `github-pages`
+The Gemfile lists Jekyll 4 and the site's plugins directly. The `github-pages`
 bundle includes unused themes and pins `jekyll-remote-theme` to a version that
 requires vulnerable rubyzip releases. This site keeps its layouts and Sass
 locally, so it does not need that dependency.
