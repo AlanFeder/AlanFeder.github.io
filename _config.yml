@@ -21,8 +21,7 @@ resume-external: false
 resume-url: assets/AlanFeder_Resume.pdf
 #https://drive.google.com/file/d/1NgTzbKjCcOY5K4CwwgV95pzn9ZYqIgGq/view?usp=sharing
 
-url: https://AlanFeder.github.io
-# your url: https://USERNAME.github.io
+url: https://www.alanfeder.com
 
 permalink: /:title/
 
