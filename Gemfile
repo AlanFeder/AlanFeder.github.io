@@ -2,8 +2,8 @@ source 'https://rubygems.org'
 
 ruby '~> 3.3.0'
 
-# Keep the GitHub Pages Jekyll/Sass generation, but install only the plugins
-# this site uses. github-pages also pins unused remote themes to rubyzip < 3.
+# Use a standalone Jekyll build for local previews and CI. GitHub Pages
+# deploys from main with its own Jekyll and Sass versions.
 gem 'jekyll', '~> 4.4.1'
 gem 'kramdown-parser-gfm', '~> 1.1'
 
